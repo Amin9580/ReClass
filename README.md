@@ -6,3 +6,6 @@ kita
 belajar
 sama
 sama
+
+aizad 
+ajak
